@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.token
+hf_cache/
+hf_local/
+*.wav
+*.flac
+*.mp3
+.DS_Store
