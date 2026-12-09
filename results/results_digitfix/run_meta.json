@@ -1,0 +1,15 @@
+{
+  "normalizer": "T1-1.0",
+  "rules_fingerprint": "fae06d886e8e",
+  "lattice_version": "L-0.1-seed",
+  "bootstrap_B": 2000,
+  "seed": 0,
+  "models": [
+    "indicconformer-600m",
+    "whisper-large-v3-guard",
+    "whisper-large-v3-turbo",
+    "whisper-medium-guard"
+  ],
+  "n_utt": 444,
+  "n_speaker_blocks": 192
+}

@@ -1,0 +1,153 @@
+{
+  "_README": "SEED lattice for Condition C (OIWER). Every class = words treated as equivalent. Seeded ONLY from forms visible in the benchmark preview + common Hindi/Bhojpuri variants. YOU must review/extend it from the audit output (audit_outputs/variant_candidates.csv) and then FREEZE it BEFORE scoring any model. Words are written in their Tier-1-normalized form. Do NOT add vowel-length pairs like कि/की or दिन/दीन here. Split/fused forms are handled automatically by the scorer (concatenation match) - no need to list them. category must be one of: orthographic | dialect | lexical",
+  "version": "L-0.1-seed",
+  "classes": [
+    {
+      "id": "zero",
+      "category": "lexical",
+      "words": [
+        "जीरो",
+        "शून्य",
+        "शुन्य",
+        "सुन्य",
+        "शुन्न",
+        "शून्न",
+        "जिरो"
+      ]
+    },
+    {
+      "id": "two",
+      "category": "dialect",
+      "words": [
+        "दो",
+        "दू",
+        "दुई",
+        "दूई",
+        "दुइ"
+      ]
+    },
+    {
+      "id": "six",
+      "category": "dialect",
+      "words": [
+        "छह",
+        "छः",
+        "छै",
+        "छौ",
+        "छे",
+        "छव"
+      ]
+    },
+    {
+      "id": "five",
+      "category": "orthographic",
+      "words": [
+        "पांच",
+        "पाच",
+        "पान्च"
+      ]
+    },
+    {
+      "id": "nine",
+      "category": "dialect",
+      "words": [
+        "नौ",
+        "नव"
+      ]
+    },
+    {
+      "id": "rupee",
+      "category": "dialect",
+      "words": [
+        "रुपिया",
+        "रुपया",
+        "रुपैया",
+        "रूपिया",
+        "रूपया"
+      ]
+    },
+    {
+      "id": "kripa",
+      "category": "dialect",
+      "words": [
+        "किरपा",
+        "कृपा"
+      ]
+    },
+    {
+      "id": "raua",
+      "category": "orthographic",
+      "words": [
+        "रउआ",
+        "रऊआ"
+      ]
+    },
+    {
+      "id": "mehraru",
+      "category": "orthographic",
+      "words": [
+        "मेहरारू",
+        "मेहरारु",
+        "महरारू"
+      ]
+    }
+  ],
+  "domain_terms": {
+    "finance": [
+      "बैंक",
+      "खाता",
+      "यूपीआई",
+      "आईएफएससी",
+      "कार्ड",
+      "क्रेडिट",
+      "डेबिट",
+      "रुपिया",
+      "रुपया",
+      "भुगतान",
+      "पैसा",
+      "नेफ्ट",
+      "आईएमपीएस",
+      "ओटीपी",
+      "आधार"
+    ],
+    "health": [
+      "स्तनपान",
+      "गर्भ",
+      "गर्भवती",
+      "शिशु",
+      "बच्चा",
+      "आशा",
+      "एएनएम",
+      "डिलीवरी",
+      "नसबंदी",
+      "स्वास्थ्य",
+      "टीका",
+      "मधुमेह"
+    ],
+    "governance": [
+      "योजना",
+      "आवेदन",
+      "मनरेगा",
+      "मनेरगा",
+      "पंजीकरण",
+      "शिकायत",
+      "राशन",
+      "पेंशन",
+      "कौशल",
+      "प्रधानमंत्री"
+    ],
+    "agriculture": [
+      "खेती",
+      "कृषि",
+      "कृषी",
+      "बाजार",
+      "भाव",
+      "जुताई",
+      "सलाह",
+      "फसल",
+      "मल्चिंग",
+      "मशरूम",
+      "जैविक"
+    ]
+  }
+}

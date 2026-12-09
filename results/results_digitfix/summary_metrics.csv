@@ -1,0 +1,5 @@
+model,A_rawWER,A_rawWER_lo,A_rawWER_hi,B_normWER,B_normWER_lo,B_normWER_hi,C_OIWER,C_OIWER_lo,C_OIWER_hi,A_rawCER,A_rawCER_lo,A_rawCER_hi,rank_A,rank_B,rank_C
+indicconformer-600m,37.79,35.09,40.58,34.48,31.74,37.51,28.56,25.62,32.05,12.79,11.67,13.99,1,1,1
+whisper-large-v3-guard,51.69,48.34,55.26,50.93,47.64,54.5,46.25,42.78,50.09,23.37,21.14,26.19,2,2,2
+whisper-large-v3-turbo,58.35,51.52,67.75,57.57,50.81,66.94,52.63,45.64,61.94,26.55,22.26,31.88,3,3,3
+whisper-medium-guard,92.37,77.4,115.95,91.53,76.54,115.26,88.33,73.03,111.83,66.51,52.0,85.13,4,4,4

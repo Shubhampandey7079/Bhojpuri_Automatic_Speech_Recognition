@@ -1,0 +1,4 @@
+comparison,n_models,tau,lo,hi,frac_boot_identical_ranking
+A_vs_B,4,1.0,1.0,1.0,0.998
+A_vs_C,4,1.0,1.0,1.0,0.99
+B_vs_C,4,1.0,1.0,1.0,0.991

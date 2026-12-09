@@ -1,0 +1,9 @@
+{
+  "source": "train_real",
+  "n_utts": 400,
+  "tokens_per_sec_median": 9.797580393507184,
+  "tokens_per_sec_p99": 17.201762586432796,
+  "margin": 1.5,
+  "tokens_per_sec_cap": 25.802643879649196,
+  "cap_formula": "max_new_tokens = min(440, int(duration_sec * tokens_per_sec_cap) + 10)"
+}

@@ -1,0 +1,5 @@
+model,WER_A,orthographic,split_fusion,dialect_pronunciation,lexical,repetition_disfluency,number_digit_format,number_word_error,domain_term_error,tier2_vowel_length,other_true_error,of_which_heuristic_dialect,check_sum,f_number_domain_total
+indicconformer-600m,37.52,3.59,1.49,7.7,0.08,0.13,0.0,1.73,1.52,1.03,20.25,4.62,37.52,3.25
+whisper-large-v3-guard,57.88,2.57,1.37,4.3,0.0,0.25,15.13,2.88,3.92,2.11,25.36,3.77,57.88,21.93
+whisper-large-v3-turbo,58.66,3.15,1.54,4.17,0.23,0.41,11.19,3.82,5.52,2.39,26.24,3.51,58.66,20.54
+whisper-medium-guard,66.45,1.16,1.06,3.14,0.0,0.28,11.44,8.14,7.96,1.91,31.37,2.92,66.45,27.53

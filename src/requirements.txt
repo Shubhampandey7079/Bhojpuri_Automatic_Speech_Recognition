@@ -1,0 +1,11 @@
+datasets[audio]
+soundfile
+librosa
+jiwer
+numpy
+pandas
+scipy
+transformers
+accelerate
+torch
+tqdm

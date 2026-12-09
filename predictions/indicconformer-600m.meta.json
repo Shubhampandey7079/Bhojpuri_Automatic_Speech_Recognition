@@ -1,0 +1,1 @@
+{"model": "indicconformer-600m", "kind": "indicconformer", "hf_id": "ai4bharat/indic-conformer-600m-multilingual", "language": "hi", "decoder": "ctc", "seconds": 1154.4, "n": 444, "decoding": "greedy/default", "guard": null}
